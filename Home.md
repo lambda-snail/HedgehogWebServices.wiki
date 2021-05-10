@@ -4,7 +4,7 @@
 
 Here you can find the documentation for the three projects in the solution:
 
-* [Hedgehog.Core](Documentation/Core/index.md)
+* [Hedgehog.Core](../Documentation/Core/index.md)
 
 * [Hedgehog.Infrastructure](Documentation/Infrastructure/index.md)
 
